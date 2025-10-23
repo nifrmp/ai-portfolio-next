@@ -1,0 +1,123 @@
+/* Minimal global styles are inline for simplicity; add Tailwind if desired. */
+/* 🌿 Nicole's Green Portfolio — Sage & Light Pink Theme */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #9caf88; /* sage green */
+  color: #f8d7da; /* light pink text */
+  font-family: "Segoe UI", "Poppins", sans-serif;
+}
+
+h1, h2, h3 {
+  color: #f8d7da;
+  text-shadow: 1px 1px 3px rgba(124, 148, 115, 0.6);
+}
+
+a {
+  color: #f8d7da;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #f2a7b1;
+}
+
+/* Cards and sections */
+.card {
+  background: #7c9473;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(124, 148, 115, 0.6);
+  color: #f8d7da;
+  padding: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #f8d7da;
+  color: #7c9473;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 8px #f2a7b1;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  box-shadow: 0 0 15px #f2a7b1;
+  transform: scale(1.02);
+}
+
+/* Inputs */
+input, textarea {
+  border: 1px solid #f8d7da;
+  background-color: #8fa982;
+  color: #f8d7da;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(248, 215, 218, 0.7);
+}
+
+/* Scrollbar tweak for chat and projects */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #f2a7b1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #7c9473;
+}
+
+/* Typing animation */
+@keyframes blink {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+/* === Navbar Hover Glow === */
+.nav-link:hover {
+  color: #ffe6ea;
+  text-shadow: 0 0 8px #f2a7b1;
+}
+
+/* === Animated Pink Underline for Navbar === */
+.nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #f2a7b1; /* soft pink underline */
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* === Sticky Header (always visible on scroll) === */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(6px); /* soft glassy effect */
+  background-color: rgba(124, 148, 115, 0.9); /* sage with slight transparency */
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
